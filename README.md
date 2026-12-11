@@ -21,7 +21,7 @@ Built by hand with HTML and CSS. It uses a dark gradient background and liquid-g
 - **Experience:** Tap Academy, Robomatiic, IPCS Global
 - **Skills:** interface, server, database, AI, tools
 - **Education and certifications**
-- **Contact:** resume, email, LinkedIn, GitHub, phone
+- **Contact:** resume, email, LinkedIn, GitHub
 
 ## Editing contact links
 
@@ -30,7 +30,7 @@ Open `index.html` and scroll to the `ME` block near the bottom:
 ```js
 const ME = {
   email: 'adithyanmenont@gmail.com',
-  phone: '+91 99954 97541',
+  phone: '',
   linkedin: 'https://www.linkedin.com/in/adithyanmenont/',
   github: 'https://github.com/Adithyan204',
   resume: 'resume.pdf',
